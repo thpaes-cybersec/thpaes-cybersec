@@ -15,7 +15,7 @@ Fundador da **[ACID](https://github.com/ACID-Org)** (Assembleia de Ciberseguran�
 
 ## No que estou trabalhando
 
-- Formação **DESEC PRO** (400h), rumo à certificação **DCPT**
+- Formação em pentest na **DESEC Security** (400h), rumo à certificação **DCPT**
 - Prática em laboratórios do **Hack The Box**
 - Ferramentas próprias em **C** e **Python**
 
