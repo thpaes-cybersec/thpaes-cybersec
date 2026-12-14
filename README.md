@@ -1,43 +1,32 @@
-# Hello, I'm Thiago 
+# Olá, eu sou o Thiago
 
-I'm a **Computer Science student** and **Cybersecurity enthusiast** focused on **Offensive Security and Penetration Testing**.
+Estudante de Ciência da Computação (UVA) com foco em **segurança ofensiva**: pentest e red team.
+Fundador da **[ACID](https://github.com/ACID-Org)** (Assembleia de Cibersegurança e Inteligência Digital), iniciativa open source brasileira de estudo e desenvolvimento em cibersegurança.
 
-Currently studying and building hands-on experience with Linux, networking, web security, reconnaissance and security tooling.
+## No que estou trabalhando
 
-## ⦿ Cybersecurity
+- Formação **DESEC PRO** (400h), rumo à certificação **DCPT**
+- Prática em laboratórios do **Hack The Box**
+- Ferramentas próprias em **C** e **Python**
 
-- Offensive Security
-- Penetration Testing
-- Networking fundamentals
-- OSI & TCP/IP
-- Web Security
+## Projetos
 
-## ⦿ Technologies
+| Projeto | Descrição |
+|---|---|
+| [security-tools](https://github.com/ACID-Org/security-tools) | Port scanner TCP em C, com versão em Python em desenvolvimento |
+| [ACID](https://github.com/ACID-Org/acid) | Manifesto, guia de contribuição e organização da iniciativa |
 
-- **Languages:** Python, Bash, C
-- **Operating Systems:** Linux, Windows
-- **Tools:** Git, GitHub, Docker
-- **Networking:** TCP/IP, OSI Model
+## Ferramentas e conhecimentos
 
-## ⦿ ACID
+- **Segurança:** OWASP Top 10, Burp Suite, Nmap, Wireshark
+- **Sistemas e redes:** Linux (Fedora), Windows, Docker, OSI e TCP/IP
+- **Linguagens:** Python, Bash, C
+- **Outros:** Git, GitHub, Excel
 
-Founder of **ACID — Assembleia de Cibersegurança e Inteligência Digital**.
+## Contato
 
-A community focused on learning, research and collaboration in cybersecurity.
+- LinkedIn: [thiago-paes-cybersec](https://www.linkedin.com/in/thiago-paes-cybersec/)
+- E-mail: thpaes.cybersec@gmail.com
+- Sorocaba, SP
 
-> **Aprendemos juntos. Construímos juntos. Hackeamos juntos.**
-
-## ⦿ Education
-
-- **B.S. in Computer Science** — Universidade Veiga de Almeida (UVA) | *In Progress*
-- **Professional Pentest Program** — DESEC Security | *In Progress*
-- **Introduction to Cybersecurity**
-
-## ⦿ Contact
-
-- Linkedin: [Thiago Paes](https://www.linkedin.com/in/thiago-paes-cybersec/)
-- Email: thpaes.cybersec@gmail.com
-
----
-
-*Always learning, building and breaking things to understand how they work.*
+*Aprendendo, construindo e quebrando coisas para entender como funcionam.*
