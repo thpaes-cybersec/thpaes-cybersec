@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Thiago Paes: segurança ofensiva, pentest e red team" width="100%">
+  <img src="assets/banner-thiago-paes.png" alt="Thiago Paes: segurança ofensiva, pentest e red team" width="100%">
 </p>
 
 <p align="center">
